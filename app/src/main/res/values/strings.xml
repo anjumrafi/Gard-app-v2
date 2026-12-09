@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ReelGuard</string>
+    <string name="service_desc">Detects when you open Reels/Shorts in selected apps, closes them and starts a lock countdown. No data leaves your phone.</string>
+</resources>
